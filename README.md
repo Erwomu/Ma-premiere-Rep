@@ -1,2 +1,2 @@
 # Ma-premiere-Rep
-This is my fast repository on GitHub.
+This is my first repository on GitHub.
