@@ -1,0 +1,3 @@
+string Word = " Code "
+Print (Word)
+// This is how we do it.
